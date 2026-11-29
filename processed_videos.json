@@ -1833,5 +1833,15 @@
     "title": "HARU-4B The Mini Bidirectional Voice Model",
     "processed_at": "2026-11-28T14:46:46Z",
     "status": "ok"
+  },
+  "UauJ9ELI0xQ": {
+    "title": "SenseNova Loop-9B: The In-Between Looped Model",
+    "processed_at": "2026-11-29T14:46:50Z",
+    "status": "ok"
+  },
+  "iR4Cy-RURbo": {
+    "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+    "processed_at": "2026-11-29T14:47:07Z",
+    "status": "ok"
   }
 }

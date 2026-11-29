@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T14:46:47Z",
+  "last_updated": "2026-11-29T14:47:07Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1614,6 +1614,16 @@
         "video_id": "rOOG2O3GrpE",
         "channel": "Sam Witteveen",
         "title": "HARU-4B The Mini Bidirectional Voice Model"
+      },
+      {
+        "video_id": "UauJ9ELI0xQ",
+        "channel": "Sam Witteveen",
+        "title": "SenseNova Loop-9B: The In-Between Looped Model"
+      },
+      {
+        "video_id": "iR4Cy-RURbo",
+        "channel": "IBM Technology",
+        "title": "Why AI Agents Need Sandboxes for Security & Access Control"
       }
     ],
     "Large Language Models": [
@@ -30254,6 +30264,137 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-11-28T14:46:46Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "UauJ9ELI0xQ",
+      "url": "https://www.youtube.com/watch?v=UauJ9ELI0xQ",
+      "title": "SenseNova Loop-9B: The In-Between Looped Model",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-11-29",
+      "duration_seconds": 1177,
+      "metrics": {
+        "views": 787,
+        "likes": 54,
+        "comments": 19
+      },
+      "metadata": {
+        "description": "In this video I look at SenseNova Loop-9B which fits in nicely between NVIDIA's Dory 4B and the previous Inkling 2 Mini from Thinking Machines\n\nHF: https://huggingface.co/sensenova/SenseNova-Loop-9B\nGitHub: https://github.com/OpenSenseNova/SenseNova-Loop\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Intro: SenseNova Loop-9B\n01:52 SenseTime’s claim and the Qwen3.5-9B base\n02:32 Apache 2.0, 256K context\n03:05 Preview vs final release benchmarks\n03:41 Official AWQ and GGUF\n04:20 Dory vs Loop-9B vs Inkling 2 Mini\n05:12 Memory: quants and VRAM\n06:29 How the loop works\n07:51 Manifold-constrained Hyper-connections\n11:59 SenseTime’s benchmarks vs Qwen3.8-27B\n12:45 Who is this model for?\n14:08 What this means for looped models\n15:14 Demo\n18:39 Verdict\n19:06 Wrap-up",
+        "tags": [
+          "SenseNova Loop-9B",
+          "SenseNova",
+          "SenseTime",
+          "looped model",
+          "looped transformer",
+          "looped LLM",
+          "latent reasoning",
+          "mHC",
+          "manifold constrained hyper connections",
+          "Qwen3.5-9B",
+          "Qwen 3.5 9B",
+          "Qwen3.8-27B",
+          "NVIDIA Dory",
+          "Nemotron Labs Dory",
+          "Inkling 2 Mini",
+          "Thinking Machines",
+          "local LLM",
+          "open source LLM",
+          "Apache 2.0",
+          "GGUF",
+          "AWQ",
+          "llama.cpp",
+          "9B model",
+          "small LLM",
+          "run LLM locally",
+          "AI model review"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-11-29T14:46:50Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "iR4Cy-RURbo",
+      "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+      "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+      "channel": "IBM Technology",
+      "published_at": "2026-11-29",
+      "duration_seconds": 379,
+      "metrics": {
+        "views": 3177,
+        "likes": 171,
+        "comments": 19
+      },
+      "metadata": {
+        "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM\n\nGiving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and protects production systems.\n\n 00:00 – See Why Powerful AI Agents Create Security Risk\n 00:30 – Understand Prompt Injection Against AI Agents\n 00:56 – Sandbox AI Agents with Policy Controls\n 01:32 – Restrict Agent Access with Default Deny\n 02:14 – Protect AI Agent Secrets and Credentials\n 03:14 – Enforce AI Agent Policies with a Supervisor\n 04:10 – Manage Agent Sandboxes from a Gateway\n 04:35 – Deploy Sandboxes Across Containers and Kubernetes\n 05:00 – Monitor and Update AI Agent Policies\n 05:36 – Keep AI Agents Inside Their Security Boundary\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~S3VGsFF1f\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagentsecurity #aiagents #sandbox #aisecurity #cybersecurity \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-11-29T14:47:07Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
