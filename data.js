@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-11-29T14:47:07Z",
+  "last_updated": "2026-11-30T17:51:45Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1624,6 +1624,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "iR4Cy-RURbo",
         "channel": "IBM Technology",
         "title": "Why AI Agents Need Sandboxes for Security & Access Control"
+      },
+      {
+        "video_id": "A4mVHSblhXM",
+        "channel": "IBM Technology",
+        "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?"
       }
     ],
     "Large Language Models": [
@@ -30395,6 +30400,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-11-29T14:47:07Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "A4mVHSblhXM",
+      "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+      "channel": "IBM Technology",
+      "published_at": "2026-11-30",
+      "duration_seconds": 371,
+      "metrics": {
+        "views": 13088,
+        "likes": 223,
+        "comments": 20
+      },
+      "metadata": {
+        "description": "Learn more about Code Governance here → https://ibm.biz/~mzfEhMuxt\n\nAI can generate code fast, but can you trust it? Sam Anthony explains how validation and governance help teams verify AI coding agents across testing, security, requirements, and outcomes. Learn what AI-generated code needs before it's ready to ship.\n\n 00:00 – Ask If AI-Generated Code Is Ready to Ship\n 01:04 – Govern AI Coding Agents Across the SDLC\n 01:37 – Build Guardrails and Validation Into Development\n 02:16 – Validate AI Outcomes, Not Just Code Outputs\n 02:48 – Scale Verification with AI Agent Autonomy\n 03:33 – Make AI Governance Continuous\n 03:56 – Catch AI-Generated Bugs Earlier\n 04:41 – Validate Every Feature, Commit & Pull Request\n 05:01 – Use Governance to Ship AI Code Faster\n 05:28 – Move AI Code from Prompt to Production\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~ctSUXuS4U\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aicodingagents #agenticcoding #aigovernance #softwareengineering  \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-11-30T17:51:45Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
