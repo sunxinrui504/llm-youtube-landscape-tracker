@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-03T14:11:06Z",
+  "last_updated": "2026-12-04T20:06:23Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1664,6 +1664,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "q90cWKfItQU",
         "channel": "IBM Technology",
         "title": "7 AI Skills You Actually Need"
+      },
+      {
+        "video_id": "ggIiousIwMo",
+        "channel": "Sam Witteveen",
+        "title": "SambaNova - Optimizing Your Latency Budget"
+      },
+      {
+        "video_id": "nPVx2GXAG4Y",
+        "channel": "IBM Technology",
+        "title": "The year AI broke math: 2026 in review"
       }
     ],
     "Large Language Models": [
@@ -30916,6 +30926,141 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-03T14:11:06Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "ggIiousIwMo",
+      "url": "https://www.youtube.com/watch?v=ggIiousIwMo",
+      "title": "SambaNova - Optimizing Your Latency Budget",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-04",
+      "duration_seconds": 915,
+      "metrics": {
+        "views": 2398,
+        "likes": 38,
+        "comments": 5
+      },
+      "metadata": {
+        "description": "This video is sponsored by SambaNova.\n\nTry SambaCloud: https://fandf.co/3VoDgzs\n\nEvery agent has a latency budget In this video I look at how fast inference changes what you can fit inside that budget, and build three patterns on SambaCloud.\n\nSambaNova workshop at AI Engineer Sydney, Wed Dec 9 — Build a Multi-Agent Harness on SambaNova Cloud with GLM 5.3: https://fandf.co/4zYY6Ut\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n0:00 Intro\n0:43 Every agent has a latency budget\n3:01 What is SambaCloud?\n5:29 Pattern 1: Best-of-8 with tests\n7:05 Pattern 2: The agent loop\n9:04 Pattern 3: Fan-out with sub-agents\n11:59 Where the speed comes from\n12:55 Hands-on workshop in Sydney\n14:15 Takeaways\n14:41 Try it on SambaCloud",
+        "tags": [
+          "sambanova",
+          "sambacloud",
+          "sambanova cloud",
+          "sambanova api",
+          "sambanova rdu",
+          "sambanova sn50",
+          "fast inference",
+          "fastest ai inference",
+          "ai inference",
+          "llm inference",
+          "latency budget",
+          "agent latency",
+          "ai agents",
+          "multi agent",
+          "agent harness",
+          "custom agent harness",
+          "parallel agents",
+          "sub agents",
+          "best of n sampling",
+          "agent loop",
+          "glm 5.3",
+          "minimax m3.1 flash",
+          "gpt-oss",
+          "gemma 4",
+          "open weight models",
+          "openai api",
+          "anthropic api",
+          "reconfigurable dataflow unit",
+          "dataflow architecture",
+          "ai engineer sydney"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-04T20:06:06Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "nPVx2GXAG4Y",
+      "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+      "title": "The year AI broke math: 2026 in review",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-04",
+      "duration_seconds": 3980,
+      "metrics": {
+        "views": 5863,
+        "likes": 46,
+        "comments": 7
+      },
+      "metadata": {
+        "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~0PDbQslg1\n\nThis week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riemann hypothesis with help from Claude. Next, Kush reflects on what makes mathematics meaningful, tracing how a paper from 1966 found new applications in machine learning decades later.\n\nThen, David and Kush revisit the defining moments of 2026, season by season. In winter, GPT-5.2 Pro solved Erdős problem #728. By spring, the mathematics community responded with the Leiden Declaration, establishing principles for AI use in mathematical research. In summer, Claude disproved the 87-year-old Jacobian conjecture, and Terence Tao called for a rethinking of the field’s incentives. Finally, OpenAI released hundreds of mathematical proofs at once. What happens to a profession built around solving problems when solutions are no longer scarce?\n\nAll that and more on Mixture of Experts.\n\n00:00 – Intro\n01:14 – Did AI just prove Riemann? \n14:30 – What math means to a mathematician\n23:22 – Winter: AI cracks an Erdős problem\n31:18 – Spring: Mathematicians respond to AI\n43:52 – Summer: Terence Tao's case for change\n54:16 – Fall: What mathematicians do now\n \n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~apUfqigLa\n#riemannhypothesis  #anthropic #AImathematics\n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-04T20:06:23Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
