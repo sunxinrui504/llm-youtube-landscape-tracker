@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-04T20:06:23Z",
+  "last_updated": "2026-12-06T14:54:57Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1674,6 +1674,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "nPVx2GXAG4Y",
         "channel": "IBM Technology",
         "title": "The year AI broke math: 2026 in review"
+      },
+      {
+        "video_id": "Fz2aDazr-B4",
+        "channel": "Sam Witteveen",
+        "title": "Unlimited SVG - OCR Learns to Draw"
+      },
+      {
+        "video_id": "TmtNq5pELvk",
+        "channel": "IBM Technology",
+        "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents"
       }
     ],
     "Large Language Models": [
@@ -31061,6 +31071,134 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-04T20:06:23Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Fz2aDazr-B4",
+      "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
+      "title": "Unlimited SVG - OCR Learns to Draw",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-06",
+      "duration_seconds": 549,
+      "metrics": {
+        "views": 798,
+        "likes": 71,
+        "comments": 2
+      },
+      "metadata": {
+        "description": "Baidu’s Unlimited SVG turns images into editable SVG code. An OCR model built on DeepSeek OCR, tested on CAD drawings, floor plans and photos.\n\nUnlimited SVG (Hugging Face): https://huggingface.co/baidu/Unlimited-SVG\nCode (GitHub): https://github.com/baidu/Unlimited-SVG\nBlog: https://unlimited-svg.github.io/\nCase gallery: https://unlimited-svg.github.io/case/\nDemo (HF Space): https://huggingface.co/spaces/baidu/Unlimited-SVG\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n0:00 Intro: A CAD drawing redrawn as SVG\n0:31 Unlimited SVG: Baidu’s open model\n0:43 Built on DeepSeek OCR\n3:22 How it works\n5:12 My test harness\n5:34 Baidu’s gallery\n6:01 Edit the text, no redrawing\n6:13 CAD drawings\n6:25 Limits and three practical tips\n7:18 What it’s really for\n8:30 Wrap-up",
+        "tags": [
+          "unlimited svg",
+          "baidu unlimited svg",
+          "image to svg",
+          "image to svg ai",
+          "image to vector",
+          "ai svg generator",
+          "editable svg",
+          "deepseek ocr",
+          "deepseek-ocr",
+          "baidu ernie",
+          "ernie unlimited svg",
+          "svg ai model",
+          "open source svg model",
+          "raster to vector",
+          "png to svg",
+          "cad to svg",
+          "floor plan to svg",
+          "vision language model",
+          "mixture of experts",
+          "local ai model",
+          "hugging face",
+          "sam witteveen",
+          "deepseek encoder"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-06T14:54:39Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "TmtNq5pELvk",
+      "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-06",
+      "duration_seconds": 444,
+      "metrics": {
+        "views": 7106,
+        "likes": 261,
+        "comments": 21
+      },
+      "metadata": {
+        "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM\n\nOne LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency without sacrificing capability.\n\n 00:00 – See Why One LLM Isn't Enough for AI Agents\n 00:43 – Understand What Semantic Routing Does\n 01:14 – Route Models, Reasoning, Security & Cached Answers\n 01:57 – Follow Semantic Routing Through an AI Coding Agent\n 03:06 – Send Simple Requests to Smaller Local Models\n 03:33 – Route Hard Problems to Reasoning Models\n 03:53 – Keep Sensitive Data on Safer AI Routes\n 04:42 – Stop Prompt Injection Before It Reaches the Model\n 05:05 – Route by Language & Reuse Semantic Cache\n 05:48 – Handle Misroutes with Guardrails and Fallbacks\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~yLDW0RPwp\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagents #llm #agenticai #aisecurity \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-06T14:54:57Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
