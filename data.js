@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-06T14:54:57Z",
+  "last_updated": "2026-12-07T17:56:20Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1684,6 +1684,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "TmtNq5pELvk",
         "channel": "IBM Technology",
         "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents"
+      },
+      {
+        "video_id": "S402tNrNeg4",
+        "channel": "AI Explained",
+        "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI"
+      },
+      {
+        "video_id": "ueLPr_YjAnY",
+        "channel": "IBM Technology",
+        "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough"
       }
     ],
     "Large Language Models": [
@@ -31199,6 +31209,110 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-06T14:54:57Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "S402tNrNeg4",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel": "AI Explained",
+      "published_at": "2026-12-07",
+      "duration_seconds": 1384,
+      "metrics": {
+        "views": 7399,
+        "likes": 489,
+        "comments": 118
+      },
+      "metadata": {
+        "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how unpredictable the near future might be...\n\nhttps://www.patreon.com/AIExplained/posts/crucial-curve-in-176463479\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nChapters:\n00:00 - Introduction\n03:54 - A cap on superintelligence?\n10:04 - can perplexity be gamed?\n12:19 - No wall\n16:42 - superintelligence moment vs permanent condition\n19:48 - Four Models of Threat\n\nAxios - The NSA's secret scramble to slow down AI: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\n\nReuters - US NSA weighing restrictions on AI-powered cryptography work: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\n\nThe Information - OpenAI walls off cryptography research: https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math\n\nOpenAI - People must remain in control of the future: https://openai.com/index/people-must-remain-in-control-of-the-future/\n\nSam Altman on a16z - Why the future is getting harder to predict: https://www.youtube.com/watch?v=oXqDllZfe5g\n\nOpenAI - Perplexity and Intelligence: https://openai.com/index/perplexity-and-intelligence/\n\nAnthropic - Measuring model capabilities for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n\nThe Guardian - Jared Kaplan on allowing AI to train itself: https://www.theguardian.com/technology/ng-interactive/2025/dec/02/jared-kaplan-artificial-intelligence-train-itself\n\nDario Amodei - We Must Pace the Frontier, Part 2: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\nDario Amodei - The Adolescence of Technology: https://darioamodei.com/essay/the-adolescence-of-technology\n\nAnthropic - Interpretability team priorities update: https://transformer-circuits.pub/2026/priorities-update/index.html\n\nAnthropic - Containing AI agents with honeytokens: https://www.anthropic.com/research/honeytokens\n\nSam McCandlish on compute below 1e26 FLOPs: https://x.com/Sam_McCandlish/status/2128885908955160845\n\nSam McCandlish on pretraining loss and ECI: https://x.com/Sam_McCandlish/status/2129273805088673983\n\nKshitij Sachan on pacing outputs: https://x.com/SachanKshitij/status/2128943098671866037\n\nJackson Kernion on data and algorithms over compute: https://x.com/JacksonKernion/status/2128904296884523303\n\nArnaud Autef on distillation and the 1e26 figure: https://x.com/arnaud_autef/status/2128919995124265391\n\nBoaz Barak - Human empowerment in a few fake graphs: https://x.com/boazbaraktcs/status/2124884201283485934\n\nShaya Zarkesh - Why I quit Anthropic: https://x.com/shaya_zarkesh/status/2127832540467933197\n\nEge Erdil - What is the plan?: https://x.com/EgeErdil2/status/2129706443196780727\n\nJoshua Achiam on discoveries that could destroy the world: https://x.com/jachiam0/status/2129337228795269526\n\nScott Alexander reply to Dario Amodei: https://x.com/slatestarcodex/status/2127450547443937347\n\nAI Explained reply to Dario Amodei: https://x.com/AIExplainedYT/status/2127418065100980224\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/\n\nPodcast: https://aiexplainedopodcast.buzzsprout.com/",
+        "tags": []
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-07T17:56:01Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "ueLPr_YjAnY",
+      "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+      "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-07",
+      "duration_seconds": 662,
+      "metrics": {
+        "views": 12322,
+        "likes": 236,
+        "comments": 19
+      },
+      "metadata": {
+        "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn\n\nSecure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond generated code.\n\n 00:00 – See How AI Agents Expand Software Security Risk\n 01:18 – Understand DevSecOps for AI Development\n 02:49 – Compare DevSecOps with Shift Left Security\n 04:12 – Control What AI Coding Agents Can Do\n 05:26 – Build a DevSecOps Pipeline for AI-Assisted Development\n 06:35 – Turn Security Findings into a Feedback Loop\n 07:03 – Go Beyond Vulnerability Scanning\n 07:56 – Keep Humans in Control of AI Development\n 08:49 – Secure the Expanded Agentic AI Attack Surface\n 09:37 – Govern AI-Driven Software Delivery End to End\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~Ehttvq0G5\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#devsecops #aicodingagents #aisecurity #agenticai #cicd \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-07T17:56:19Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
