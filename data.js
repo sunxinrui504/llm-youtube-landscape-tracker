@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-08T17:29:10Z",
+  "last_updated": "2026-12-09T19:43:31Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1709,6 +1709,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "jWO6xPTQ2ac",
         "channel": "IBM Technology",
         "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates"
+      },
+      {
+        "video_id": "_S9hfFa-REU",
+        "channel": "IBM Technology",
+        "title": "Quantum deadlines move up, and AI targets government agencies"
       }
     ],
     "Large Language Models": [
@@ -31513,6 +31518,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-08T17:29:10Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "_S9hfFa-REU",
+      "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+      "title": "Quantum deadlines move up, and AI targets government agencies",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-09",
+      "duration_seconds": 2796,
+      "metrics": {
+        "views": 7278,
+        "likes": 109,
+        "comments": 8
+      },
+      "metadata": {
+        "description": "Visit Security Intelligence podcast page to get more security content  → https://ibm.biz/~GXzfIqeHR\n\nIf your post-quantum migration plan targets 2030, it may be time to move the date up.\n\nThis week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders. Then J.R. Rao sits down with Patrick for a one-on-one on post-quantum cryptography.\n\nFirst, CISA says it has responded to numerous incidents involving agentic offensive frameworks: AI-powered penetration testing platforms used against federal, state and local government agencies. The tactics are familiar, but the speed and volume are not. Can defenders keep pace?\n\nThen, the React2Keys campaign exploited the React2Shell vulnerability to breach about 400 organizations in roughly 10 days, according to researchers at CloudSEK. The attackers used AI to rank stolen keys by value, then ran up the bill on victims' own AI accounts. Rotating credentials is step one. What comes next?\n\nThen, retailers head into peak season facing a rise in AI-powered attacks, and only 43% of small and midsize retailers carry cyber insurance, according to insurer CFC. The panel debates why security belongs in every holiday resilience plan.\n\nFinally, advances in AI are pulling the quantum timeline forward, and the NSA is calling for a faster move to post-quantum cryptography. IBM's CTO of Security Research explains what that means for your migration plan and where to start today.\n\n0:00 – Intro\n01:14 – CISA confronts AI-powered attacks\n13:25 – Inside the React2Keys campaign\n22:53 – Holiday ransomware and cyber insurance\n33:13 – AI puts quantum readiness to the test\n\nAll that and more on Security Intelligence.\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~AAM4WJgSI\n#quantumsafe #AIpoweredcyberattacks #cybersecurity \n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-09T19:43:31Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
