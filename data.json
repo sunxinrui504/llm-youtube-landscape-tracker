@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:09:06Z",
+  "last_updated": "2026-12-12T04:49:40Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1724,6 +1724,11 @@
         "video_id": "FjtrS3hzXh0",
         "channel": "IBM Technology",
         "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery"
+      },
+      {
+        "video_id": "_Vqvqbg3s9o",
+        "channel": "IBM Technology",
+        "title": "The problem with pausing AI development. Plus, who owns your AI's memory?"
       }
     ],
     "Large Language Models": [
@@ -31689,6 +31694,59 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-10T12:09:06Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "_Vqvqbg3s9o",
+      "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+      "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-11",
+      "duration_seconds": 2207,
+      "metrics": {
+        "views": 8949,
+        "likes": 86,
+        "comments": 11
+      },
+      "metadata": {
+        "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~8QgfmO94f\n\nWhat would it take to slow down AI development?\n\nThis week on Mixture of Experts, host David Zax is joined by Derek Robertson, Gabe Goodhart and Kaoutar El Maghraoui. First, recent advances in AI's mathematical capabilities renew calls to slow down AI development. The panel weighs what the industry stands to gain and lose from a pause. Next, NVIDIA, OpenAI, Microsoft and Notion push for greater interoperability between AI agents. Drawing on Gabe's work developing the Open Memory Protocol, panelists debate who should own AI memory and how users could carry their personal context from one agent to another. Finally, Google and Roblox introduce new ways to create video games with AI. When anyone can make a game with a prompt, is the fun in creating it or playing it? \n\nAll that and more on Mixture of Experts.\n\n0:00 – Intro\n01:06 – AI labs renew calls for a slowdown\n15:24 – The push for portable AI memory\n32:03 – Google & Roblox bet on AI-made games\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~U9PZvcWIN\n#aisafety #anthropic #aislowdown\n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-12T04:49:40Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
