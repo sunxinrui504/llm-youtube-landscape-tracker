@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-12T04:49:40Z",
+  "last_updated": "2026-12-14T02:58:07Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1729,6 +1729,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "_Vqvqbg3s9o",
         "channel": "IBM Technology",
         "title": "The problem with pausing AI development. Plus, who owns your AI's memory?"
+      },
+      {
+        "video_id": "63vIoQjWhtM",
+        "channel": "Sam Witteveen",
+        "title": "HARU-122B - Same Voice AI, 30x Bigger Brain"
+      },
+      {
+        "video_id": "8CGOcXDFyls",
+        "channel": "IBM Technology",
+        "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask"
       }
     ],
     "Large Language Models": [
@@ -31747,6 +31757,136 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-12T04:49:40Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "63vIoQjWhtM",
+      "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
+      "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-13",
+      "duration_seconds": 601,
+      "metrics": {
+        "views": 13046,
+        "likes": 246,
+        "comments": 35
+      },
+      "metadata": {
+        "description": "In this video I look at Haru 122B the much bigger sibling of the 4B Duplex Voice model I recently looked at on the channel\n\nHaru-122B Launch Page: https://www.higurashi.ai/haru122b/\nHF: https://huggingface.co/higurashi-ai/\nGitHub: https://github.com/higurashi-ai/Haru\n\nHaru-4B Blog Post: https://blog.higurashi.ai/melte/haru4b/\n\nHaru-4B video: https://www.youtube.com/watch?v=rOOG2O3GrpE\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Intro: Haru-4B to Haru-122B\n00:23 30x bigger\n00:56 What scaling up gives: intelligence and expressiveness\n01:32 Model card: no benchmarks, known limits\n03:10 Demo\n05:55 Verdict: 4B vs 122B\n06:18 Caveat: base model vs fine-tune\n08:03 Can you run it? BF16, NVFP4, GGUF\n09:39 Wrap-up",
+        "tags": [
+          "Haru-122B",
+          "Haru 122B",
+          "Haru-122B-A10B-Preview",
+          "Haru-4B",
+          "Haru 4B",
+          "Higurashi",
+          "Higurashi AI",
+          "full duplex",
+          "full duplex speech model",
+          "full duplex voice AI",
+          "voice AI",
+          "open source voice AI",
+          "open weight speech model",
+          "speech to speech",
+          "real time voice AI",
+          "conversational AI",
+          "voice assistant",
+          "Qwen3.5-122B",
+          "Qwen 3.5",
+          "mixture of experts",
+          "NVFP4",
+          "GGUF",
+          "RTX PRO 6000",
+          "DGX Spark",
+          "local voice AI"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-14T02:57:46Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "8CGOcXDFyls",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-13",
+      "duration_seconds": 711,
+      "metrics": {
+        "views": 37388,
+        "likes": 669,
+        "comments": 127
+      },
+      "metadata": {
+        "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o\n\nWhat if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring, governance, and guardrails.\n\n 00:00 – What Is AI’s Dark Genie Problem?\n 00:49 – See How AI Agents Grant Your Wishes\n 01:35 – Find the Gap Between Instructions and Intent\n 02:13 – Understand the King Midas Alignment Problem\n 02:47 – Explore the Paperclip Maximizer Problem\n 04:29 – Compare Literal vs. Maximizing AI Agents\n 05:56 – Turn AI Alignment into an AI Security Problem\n 07:14 – See How AI Agents Adapt to Security Barriers\n 09:19 – Ask Whether AI Sandboxing Is Enough\n 10:10 – Control AI with Alignment, Containment & Monitoring\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~FxwIhnmHg\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagents #agenticai #aisecurity #aiguardrails \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-14T02:58:07Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
