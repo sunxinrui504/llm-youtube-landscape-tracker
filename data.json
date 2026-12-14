@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T02:58:07Z",
+  "last_updated": "2026-12-14T23:57:34Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1739,6 +1739,21 @@
         "video_id": "8CGOcXDFyls",
         "channel": "IBM Technology",
         "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask"
+      },
+      {
+        "video_id": "pcAHBLaR3jY",
+        "channel": "Two Minute Papers",
+        "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do"
+      },
+      {
+        "video_id": "Cnm1S_POLoI",
+        "channel": "Sam Witteveen",
+        "title": "Nanbeige4.3-3B vs MiniCPM5-15B-A2.5B: Why the Smaller Model Is Slower"
+      },
+      {
+        "video_id": "-Mip_TAht3M",
+        "channel": "IBM Technology",
+        "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?"
       }
     ],
     "Large Language Models": [
@@ -31887,6 +31902,189 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-14T02:58:07Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "pcAHBLaR3jY",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "channel": "Two Minute Papers",
+      "published_at": "2026-12-14",
+      "duration_seconds": 364,
+      "metrics": {
+        "views": 159899,
+        "likes": 3726,
+        "comments": 191
+      },
+      "metadata": {
+        "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+        "tags": [
+          "ai"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-14T23:57:01Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Cnm1S_POLoI",
+      "url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
+      "title": "Nanbeige4.3-3B vs MiniCPM5-15B-A2.5B: Why the Smaller Model Is Slower",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-14",
+      "duration_seconds": 1099,
+      "metrics": {
+        "views": 9280,
+        "likes": 169,
+        "comments": 25
+      },
+      "metadata": {
+        "description": "In this video, I compare two of the smaller smart models that are built for agentic use cases. Nanbeige4.3-3B & MiniCPM5-15B-A2.5B\n\nHF: https://huggingface.co/Nanbeige/Nanbeige4.3-3B\nHF: https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B\n\nLooped Transformers\nDory video: https://www.youtube.com/watch?v=vSCYL8ySh9g\nSenseNova Loop-9B video: https://www.youtube.com/watch?v=UauJ9ELI0xQ\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Intro\n01:13 Nanbeige4.3-3B: A looped transformer\n02:59 MiniCPM5-15B-A2.5B: mixture of experts\n04:37 The test setup: six tests, GPU and CPU\n06:00 Test 1: raw speed\n06:53 Test 2: reasoning problems and token counts\n08:54 Test 3: coding agent\n09:47 Test 4: tool chain with a planted error\n11:55 Test 5: CPU vs GPU\n12:25 Test 6: memory and long input\n14:35 Fixed cost vs running cost\n15:30 Thinking off\n16:18 Verdict: which one to pick\n17:41 Wrap-up",
+        "tags": [
+          "Nanbeige4.3-3B",
+          "Nanbeige 4.3",
+          "Nanbeige",
+          "MiniCPM5-15B-A2.5B",
+          "MiniCPM5",
+          "MiniCPM",
+          "OpenBMB",
+          "small language model",
+          "small open model",
+          "open source LLM",
+          "open weight model",
+          "local LLM",
+          "looped transformer",
+          "mixture of experts",
+          "MoE",
+          "KV cache",
+          "llama.cpp",
+          "GGUF",
+          "Artificial Analysis",
+          "AI agents",
+          "sub-agents",
+          "LLM benchmark",
+          "local AI",
+          "RTX PRO 6000",
+          "CPU inference"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-14T23:57:17Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "-Mip_TAht3M",
+      "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-14",
+      "duration_seconds": 548,
+      "metrics": {
+        "views": 37789,
+        "likes": 535,
+        "comments": 49
+      },
+      "metadata": {
+        "description": "Learn more about AI Agent Frameworks here → https://ibm.biz/~Xw201uJfA\n\nBig coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither.\n\n 00:00 – See Why Large Agentic Coding Tasks Break Down\n 00:29 – Compare BMAD vs. GSD for AI Coding\n 01:15 – Understand the BMAD Method\n 02:19 – Use Spec-Driven Development to Ground AI Agents\n 03:37 – Understand How GSD Tackles Context Rot\n 05:01 – Give Coding Agents Focused Context\n 05:29 – Delegate Work to Fresh Subagents\n 06:12 – Compare BMAD and GSD Side by Side\n 07:18 – Choose BMAD, GSD or Neither\n 08:01 – Balance Structure, Context & Agentic Coding Overhead\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~0xzoq2p98\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#gsd #agenticcoding #aicodingagents #contextengineering \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-14T23:57:34Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
