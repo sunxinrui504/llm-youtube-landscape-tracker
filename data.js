@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-14T23:57:34Z",
+  "last_updated": "2026-12-15T17:56:48Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1754,6 +1754,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "-Mip_TAht3M",
         "channel": "IBM Technology",
         "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?"
+      },
+      {
+        "video_id": "OvlxQGTuwow",
+        "channel": "Two Minute Papers",
+        "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control"
+      },
+      {
+        "video_id": "K-ZKr2Icgfg",
+        "channel": "IBM Technology",
+        "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?"
       }
     ],
     "Large Language Models": [
@@ -32085,6 +32095,115 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-14T23:57:34Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "OvlxQGTuwow",
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "channel": "Two Minute Papers",
+      "published_at": "2026-12-15",
+      "duration_seconds": 373,
+      "metrics": {
+        "views": 67528,
+        "likes": 1714,
+        "comments": 119
+      },
+      "metadata": {
+        "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+        "tags": [
+          "ai",
+          "chatgpt",
+          "gpt astra",
+          "openai"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-15T17:56:30Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "K-ZKr2Icgfg",
+      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
+      "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-15",
+      "duration_seconds": 830,
+      "metrics": {
+        "views": 8213,
+        "likes": 153,
+        "comments": 25
+      },
+      "metadata": {
+        "description": "Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 – What Is AI Existential Risk?\n 00:54 – Risk 1: AI Misalignment & Specification Gaming\n 03:32 – Safeguard 1: AI Interpretability\n 04:24 – Risk 2: Recursive Self-Improvement\n 06:20 – Safeguard 2: Capability Thresholds\n 06:50 – Risk 3: Deceptive Alignment\n 07:58 – Safeguard 3: Chain-of-Thought Monitoring\n 08:58 – Risk 4: Instrumental Convergence & Corrigibility\n 10:36 – Risk 5: Gradual Disempowerment & Human Oversight\n 12:54 – Can Today’s AI Safeguards Address These Risks?\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~6PqbyaQCw\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#ai #aialignment #airisk #airesearch \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-15T17:56:47Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
