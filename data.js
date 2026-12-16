@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-15T17:56:48Z",
+  "last_updated": "2026-12-16T20:39:42Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1764,6 +1764,16 @@ window.__TRACKER_DATA__ = {
         "video_id": "K-ZKr2Icgfg",
         "channel": "IBM Technology",
         "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?"
+      },
+      {
+        "video_id": "WsdgTvE8N4A",
+        "channel": "Two Minute Papers",
+        "title": "DeepSeek’s New AI: This Is Where It Gets Insane"
+      },
+      {
+        "video_id": "WL6ADemWSUM",
+        "channel": "IBM Technology",
+        "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in"
       }
     ],
     "Large Language Models": [
@@ -32204,6 +32214,114 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-15T17:56:47Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "WsdgTvE8N4A",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel": "Two Minute Papers",
+      "published_at": "2026-12-16",
+      "duration_seconds": 454,
+      "metrics": {
+        "views": 167852,
+        "likes": 3239,
+        "comments": 334
+      },
+      "metadata": {
+        "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+        "tags": [
+          "ai",
+          "deepseek",
+          "deepseek flash"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-16T20:38:21Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "WL6ADemWSUM",
+      "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
+      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-16",
+      "duration_seconds": 1118,
+      "metrics": {
+        "views": 6839,
+        "likes": 85,
+        "comments": 11
+      },
+      "metadata": {
+        "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe\n\nWhy would an attacker go after your most secure system when your supplier is easier to reach?\n\nOn this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027.\n\nFirst, Sophie revisits the trends that defined the year: npm supply chain compromises, AI agents with more reach than guardrails and a wave of AI-discovered vulnerabilities she calls the “patchpocalypse.” When there are more patches than hours, what gets fixed first?\n\nThen, the conversation turns to 2027, from deepfakes that make old phishing red flags useless to why the basics still matter when attackers have AI. Plus, Sophie shares why she thinks defenders deserve more credit than they get.\n\nAll that and more on Security Intelligence.\n \n00:00 – Intro\n01:08 – 2026: Supply chain & the patchpocalypse\n08:19 – 2027: Deepfake phishing & OT attacks \n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nLearn more about cybersecurity  → https://ibm.biz/~E4OMBgFyD\n#cybersecurity #aisecurity #deepfakes\n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-16T20:39:42Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
