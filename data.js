@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-17T03:57:49Z",
+  "last_updated": "2026-12-17T12:06:20Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1779,6 +1779,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "j2OwxOGwadU",
         "channel": "3Blue1Brown",
         "title": "This solution defies* expectations"
+      },
+      {
+        "video_id": "czFRwQSDkgw",
+        "channel": "IBM Technology",
+        "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?"
       }
     ],
     "Large Language Models": [
@@ -32386,6 +32391,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-17T03:57:47Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "czFRwQSDkgw",
+      "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-17",
+      "duration_seconds": 1117,
+      "metrics": {
+        "views": 38,
+        "likes": 7,
+        "comments": 1
+      },
+      "metadata": {
+        "description": "Learn more about AI Safety here → https://ibm.biz/~8l3Cr7Wqy\n\nDoes smarter AI necessarily mean a more dangerous future? Jeff Crume examines AI existential risk by separating intelligence from intent, capability from power, and catastrophic risk from extinction risk. Learn how AI alignment, cybersecurity, defense in depth, and governance can help manage advanced AI risks.\n\n00:00 – Question Whether AI Catastrophic Risk Is Inevitable\n01:11 – Separate Real AI Risks from Worst-Case Predictions\n02:21 – Understand AI Intelligence vs. Intent\n03:21 – Explore the AI Alignment Problem\n04:17 – Can Smarter AI Reduce Unintended Harm?\n05:35 – Why Superintelligence Doesn't Mean Unlimited Power\n07:36 – Separate Catastrophic AI Risk from Extinction Risk\n11:19 – Apply Defense in Depth to AI Safety\n14:02 – Can Today's Safeguards Handle Advanced AI?\n15:17 – Evaluate AI Risks Without Assuming the Outcome\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~EylqtYmNz\n\nAI was used in the creation of the transcript, thumbnail, and metadata for this video.\n\n#ai #superintelligence #airisk #aialignment \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-17T12:06:20Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
