@@ -2018,5 +2018,10 @@
     "title": "OpenAI's Skydive can run your Mac. Should you let it?",
     "processed_at": "2026-12-18T11:47:49Z",
     "status": "ok"
+  },
+  "Q9-Jvsr2iJk": {
+    "title": "SmolSwarm: A 9B Agent Swarm on One GPU",
+    "processed_at": "2026-12-18T17:08:10Z",
+    "status": "ok"
   }
 }

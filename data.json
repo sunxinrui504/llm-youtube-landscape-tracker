@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:47:50Z",
+  "last_updated": "2026-12-18T17:08:11Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1799,6 +1799,11 @@
         "video_id": "yvkDQRxMd84",
         "channel": "IBM Technology",
         "title": "OpenAI's Skydive can run your Mac. Should you let it?"
+      },
+      {
+        "video_id": "Q9-Jvsr2iJk",
+        "channel": "Sam Witteveen",
+        "title": "SmolSwarm: A 9B Agent Swarm on One GPU"
       }
     ],
     "Large Language Models": [
@@ -32638,6 +32643,86 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-18T11:47:49Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Q9-Jvsr2iJk",
+      "url": "https://www.youtube.com/watch?v=Q9-Jvsr2iJk",
+      "title": "SmolSwarm: A 9B Agent Swarm on One GPU",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-18",
+      "duration_seconds": 935,
+      "metrics": {
+        "views": 7978,
+        "likes": 375,
+        "comments": 24
+      },
+      "metadata": {
+        "description": "Can you train AI agents to actually work as a team? In this video, I look at SmolSwarm-9B from Hugging Face, a small open model trained on its own best team runs, where 4 trained agents beat 16 untrained ones while using about a fifth of the tokens. \n\n#nvidiaai  #DellProPrecision #DellProMax #DellTech \nThanks to Dell for sponsoring the video\n\nBlog: https://huggingface.co/blog/smolswarm\nModel: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B\nGGUF: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B-GGUF\nCollection (model + datasets): https://huggingface.co/collections/HuggingFaceSwarms/smolswarm\nTraining data: https://huggingface.co/datasets/HuggingFaceSwarms/FineSwarms-Math\nCode (GitHub): https://github.com/huggingface/smol-swarm\n\nMy Hydra video: https://www.youtube.com/watch?v=vhDvDi0n1JM\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Intro:\n01:03 What Is SmolSwarm-9B?\n02:29 How the Agent Team Is Set Up\n06:23 Results: 4 Trained Agents Beat 16\n07:15 Is It Just Better at Math?\n09:10 What About Reinforcement Learning?\n09:37 Running SmolSwarm Locally\n11:01 Limits\n12:01 Takeaway",
+        "tags": [
+          "SmolSwarm",
+          "SmolSwarm-9B",
+          "Hugging Face SmolSwarm",
+          "Hugging Face",
+          "Agent Swarm",
+          "AI Agent Swarm",
+          "Multi Agent AI",
+          "AI Agent Team",
+          "Agent Teamwork",
+          "Self Distillation",
+          "Qwen3.5-9B",
+          "Open Source AI Model",
+          "Open Weight Model",
+          "Local AI Agents",
+          "Run AI Locally",
+          "GGUF",
+          "llama.cpp",
+          "Pi Coding Agent",
+          "Pi Swarm",
+          "Perplexity Hydra",
+          "Hydra 1 Flash",
+          "Fine Tuning LLM",
+          "Agent Traces",
+          "AI Agents",
+          "AI Math Benchmark",
+          "Dell Pro Max T2",
+          "RTX Pro 6000",
+          "AI News"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-18T17:08:10Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
