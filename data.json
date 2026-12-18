@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:38:43Z",
+  "last_updated": "2026-12-18T11:47:50Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1794,6 +1794,11 @@
         "video_id": "vhDvDi0n1JM",
         "channel": "Sam Witteveen",
         "title": "Hydra Flash - Perplexity’s New Model & Agent Pattern"
+      },
+      {
+        "video_id": "yvkDQRxMd84",
+        "channel": "IBM Technology",
+        "title": "OpenAI's Skydive can run your Mac. Should you let it?"
       }
     ],
     "Large Language Models": [
@@ -32580,6 +32585,59 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-17T21:38:42Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "yvkDQRxMd84",
+      "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+      "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-18",
+      "duration_seconds": 2524,
+      "metrics": {
+        "views": 1033,
+        "likes": 42,
+        "comments": 11
+      },
+      "metadata": {
+        "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~JFNZ58yBa\n\nShould you trust an AI agent like a spouse or like a new hire?\n\nThis week on Mixture of Experts, host David Zax is joined by Olivia Buzek, Volkmar Uhlig and Aaron Baughman.\n\nFirst, OpenAI releases GPT-6.3 Astra, which can keep reasoning toward a goal for up to 24 hours, and Skydive, which lets people control a Mac by voice. The panel debates how much access an AI agent should get on a personal computer, and whether today's access controls are fine-grained enough to keep one in a box. \n\nNext, Glowforge CEO Dan Shapiro documents search smuggling, where a model searches for its own guess and then cites the pages that agree with it. His analysis suggests the problem can get worse the longer models think, raising questions about whether reasoning models can learn to research objectively or whether that job falls to the people prompting them.\n\nAll that and more on Mixture of Experts.\n\n0:00 – Intro\n0:51 – OpenAI's GPT-6.3 Astra and Skydive\n26:17 – AI's search smuggling problem\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nLearn more about artificial intelligence  → https://ibm.biz/~gqcaFLxvp\n#openai #skydive #aiagents \n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-18T11:47:49Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
