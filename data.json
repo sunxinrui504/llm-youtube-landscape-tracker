@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:08:11Z",
+  "last_updated": "2026-12-19T16:16:55Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1804,6 +1804,11 @@
         "video_id": "Q9-Jvsr2iJk",
         "channel": "Sam Witteveen",
         "title": "SmolSwarm: A 9B Agent Swarm on One GPU"
+      },
+      {
+        "video_id": "Q6La0SRb0uA",
+        "channel": "Sam Witteveen",
+        "title": "Muse Glimmer1.5 - Over 5x Times Better?"
       }
     ],
     "Large Language Models": [
@@ -32723,6 +32728,57 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-18T17:08:10Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Q6La0SRb0uA",
+      "url": "https://www.youtube.com/watch?v=Q6La0SRb0uA",
+      "title": "Muse Glimmer1.5 - Over 5x Times Better?",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-19",
+      "duration_seconds": 901,
+      "metrics": {
+        "views": 1679,
+        "likes": 93,
+        "comments": 18
+      },
+      "metadata": {
+        "description": "In this video I go through Meta's latest Open Weights model Muse Glimmer 1.5 and see how it compares to Qwen4-35B and Inkling 2 Mini\n\nBlog: https://research.meta.ai/blog/muse-glimmer-1-5\nHF: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\nMuse Inference: https://dev.meta.ai/docs/muse-glimmer/muse-inference\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Glimmer 1.5 Surprise Jump\n00:57 What Changed and What Didn’t\n02:00 Missing Training Details\n03:00 Benchmark Comparisons Explained\n05:09 Tokens per Task Matters\n07:02 Speed Tricks and Spec Decoding\n08:53 Muse Inference Engine\n10:54 DFlash Speed Test\n11:12 Real World Coding Bench\n13:29 Final Verdict and Wrap Up",
+        "tags": []
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-19T16:16:54Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
