@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:16:55Z",
+  "last_updated": "2026-12-20T16:33:02Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1809,6 +1809,16 @@
         "video_id": "Q6La0SRb0uA",
         "channel": "Sam Witteveen",
         "title": "Muse Glimmer1.5 - Over 5x Times Better?"
+      },
+      {
+        "video_id": "xS8Ff7uLJTE",
+        "channel": "Sam Witteveen",
+        "title": "Cohere Transcribe 2"
+      },
+      {
+        "video_id": "tIbaq35JIe8",
+        "channel": "IBM Technology",
+        "title": "Open-Weight vs. Open-Source AI: What's the Difference?"
       }
     ],
     "Large Language Models": [
@@ -32779,6 +32789,136 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-19T16:16:54Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "xS8Ff7uLJTE",
+      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
+      "title": "Cohere Transcribe 2",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-20",
+      "duration_seconds": 631,
+      "metrics": {
+        "views": 1309,
+        "likes": 126,
+        "comments": 12
+      },
+      "metadata": {
+        "description": "Cohere has lauched 2 transcrib models - Transcribe 2 Nano: a 450M open-weights model that runs on a Mac, iPhone or iPad. In this video, I look at how to run Nano on a Mac, when to use the bigger 2B model on a GPU, and where both still lose to other transcription models.\n\nCohere blog: https://cohere.com/blog/transcribe-2\nTechnical report: https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07\nTranscribe 2 Nano (450M): https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano\nTranscribe 2 (2B): https://huggingface.co/CohereLabs/cohere-transcribe-2.0\n\nRunning Nano on a Mac\nMLX Audio: https://github.com/Neywa-Labs/mlx-audio\nNano for MLX, full precision: https://huggingface.co/mlx-community/cohere-transcribe-2.0-nano-bf16\nNano for MLX, 4-bit: https://huggingface.co/nativ-community/cohere-transcribe-2.0-nano-4bit\nCore ML build by Whisper Notes: https://github.com/WhisperNotesHQ/cohere-transcribe-2-nano-coreml\n\nRelated videos\nNemotron 3.5 Transcribe: https://www.youtube.com/watch?v=N-N3QkUw-4M\nNemotron 3 Diarization (speaker labels): https://www.youtube.com/watch?v=PZuuOXNB3Vw\n\n2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen\n\n🕵️ : Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻:Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️:Time Stamps:\n00:00 Intro\n01:45 Nemotron 3.5 Transcribe and Parakeet\n02:23 Cohere Transcribe 2: 2B and Nano\n02:51 What’s new: timestamps, language detection, clean mode\n03:39 Nano or 2B: which one to use\n04:18 Run Nano on a Mac with MLX Audio\n05:35 A faster Core ML build: 100MB of memory\n06:43 Bulk transcription with the 2B on vLLM\n07:43 Timestamps: 80 ms vs 10 ms\n08:13 Downsides\n09:35 Verdict: who should use it\n\n\n#SpeechToText #LocalAI #Cohere",
+        "tags": [
+          "local speech to text",
+          "cohere transcribe 2",
+          "cohere transcribe 2 nano",
+          "cohere transcribe",
+          "cohere nano",
+          "cohere",
+          "best local speech to text",
+          "speech to text model",
+          "local transcription",
+          "offline speech to text",
+          "speech to text mac",
+          "transcribe audio locally",
+          "transcribe audio to text",
+          "whisper alternative",
+          "word level timestamps",
+          "automatic speech recognition",
+          "asr model",
+          "mlx audio",
+          "apple silicon",
+          "core ml",
+          "vllm",
+          "nemotron 3.5 transcribe",
+          "parakeet",
+          "speaker diarization",
+          "open weights"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-20T16:32:45Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "tIbaq35JIe8",
+      "url": "https://www.youtube.com/watch?v=tIbaq35JIe8",
+      "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-20",
+      "duration_seconds": 829,
+      "metrics": {
+        "views": 2325,
+        "likes": 393,
+        "comments": 28
+      },
+      "metadata": {
+        "description": "Learn more about Open-Source AI here → https://ibm.biz/~vbgD2mGDk\n\nNot every open AI model is truly open source. Jeff Crume explains the differences between open-weight AI, open-source models, and open APIs, including model weights, training-data transparency, and licensing. Learn why access, deployment control, and security assurance aren't the same thing.\n\n00:00 – What Does Open Mean for AI Models?\n00:59 – Understand AI Model Weights\n02:33 – See What Open-Weight Models Allow\n03:30 – Understand the Limits of Open Weights\n04:08 – Define Open-Source AI\n05:15 – Compare Open-Weight vs. Open-Source AI\n06:12 – Understand Open APIs and Black-Box Models\n06:49 – Compare AI Openness with the Cake Analogy\n09:03 – Evaluate Open AI Models for Security\n10:56 – Choose the Right Open AI Model for Your Workload\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~PgWulWblb\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#opensourceai #openweights #aimodels #machinelearning #ai \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-20T16:33:01Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
