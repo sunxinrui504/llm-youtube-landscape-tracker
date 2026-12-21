@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-20T16:33:02Z",
+  "last_updated": "2026-12-21T13:51:41Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1819,6 +1819,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "tIbaq35JIe8",
         "channel": "IBM Technology",
         "title": "Open-Weight vs. Open-Source AI: What's the Difference?"
+      },
+      {
+        "video_id": "2esNdX4-djY",
+        "channel": "IBM Technology",
+        "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?"
       }
     ],
     "Large Language Models": [
@@ -32919,6 +32924,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-20T16:33:01Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "2esNdX4-djY",
+      "url": "https://www.youtube.com/watch?v=2esNdX4-djY",
+      "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-21",
+      "duration_seconds": 1053,
+      "metrics": {
+        "views": 4353,
+        "likes": 379,
+        "comments": 22
+      },
+      "metadata": {
+        "description": "Learn more about AI Agents here → https://ibm.biz/~354SS6HyY\n\nWhat's next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging trends could reshape AI systems, software, and human-AI collaboration.\n\n00:00 – Explore the Biggest AI Trends for 2027\n00:53 – Organize AI Predictions Around Build, Think & Act\n01:40 – Build AI-Native Architecture with Agent Swarms\n04:00 – Design the Agent-Native Web\n06:15 – Explore Neuro-Architected AI Models\n08:39 – Enable Continual Learning for AI Agents\n10:49 – Scale Long-Horizon AI Agents\n12:51 – Accelerate Scientific Discovery with AI Agents\n14:14 – Secure AI Agent Identity & Certification\n15:53 – Expand Human-AI Pairing Beyond Coding\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~2fbBMpQRP\n\nAI was used in the creation of the transcript, thumbnail, and metadata for this video.\n\n#ai #aitrends #aiagents #aiengineering #aifuture \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-21T13:51:40Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
