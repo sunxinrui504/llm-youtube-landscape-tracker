@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-21T13:51:41Z",
+  "last_updated": "2026-12-21T23:56:03Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1824,6 +1824,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "2esNdX4-djY",
         "channel": "IBM Technology",
         "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?"
+      },
+      {
+        "video_id": "ewlVaxIgn8s",
+        "channel": "Sam Witteveen",
+        "title": "Pack Of Pups - A Low Bit Qwen4-35B"
       }
     ],
     "Large Language Models": [
@@ -32977,6 +32982,84 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-21T13:51:40Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "ewlVaxIgn8s",
+      "url": "https://www.youtube.com/watch?v=ewlVaxIgn8s",
+      "title": "Pack Of Pups - A Low Bit Qwen4-35B",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-21",
+      "duration_seconds": 962,
+      "metrics": {
+        "views": 12376,
+        "likes": 159,
+        "comments": 31
+      },
+      "metadata": {
+        "description": "In this video I look at Pack of Pups a low bit version of Qwen4-35B\n\nBlog: https://loyal.ai/packofpups\nHF: https://huggingface.co/LoyalAI/Pack-of-Pups\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 Pack of Pups\n01:31 Ternary Weights Explained\n05:27 Mac Claims and Custom Engine\n06:32 Community GGUF and Setup\n08:11 VRAM and Speed Comparison\n08:59 Long Prompt Behavior Test\n13:27 Should You Use It?\n15:36 Wrap Up and Links",
+        "tags": [
+          "Qwen 4 35B",
+          "Qwen 4 35B A3B",
+          "Pack of Pups",
+          "Loyal AI",
+          "Loyal AI Pack of Pups",
+          "Qwen 4",
+          "Qwen 4 35B local",
+          "Qwen 4 35B Mac",
+          "Qwen 4 35B test",
+          "Qwen 4 35B llama.cpp",
+          "Qwen 4 35B 8GB VRAM",
+          "ternary LLM",
+          "ternary models",
+          "ternary AI models",
+          "1.58 bit LLM",
+          "1 bit LLM",
+          "local LLM",
+          "local LLM Mac",
+          "run LLM locally",
+          "low memory LLM",
+          "llama.cpp",
+          "GGUF",
+          "NVFP4",
+          "mixture of experts",
+          "LLM quantization",
+          "Sam Witteveen"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-21T23:56:01Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
