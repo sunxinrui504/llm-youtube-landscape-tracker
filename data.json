@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T13:14:17Z",
+  "last_updated": "2026-12-22T22:39:39Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1834,6 +1834,21 @@
         "video_id": "uvnB5U1Iego",
         "channel": "IBM Technology",
         "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines"
+      },
+      {
+        "video_id": "VkgAyJrsYdA",
+        "channel": "Yannic Kilcher",
+        "title": "Native Position Reindexing for Sparse Attention [Paper Review]"
+      },
+      {
+        "video_id": "DUvM458rSL4",
+        "channel": "Two Minute Papers",
+        "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think"
+      },
+      {
+        "video_id": "kh-JRyFcs60",
+        "channel": "Sam Witteveen",
+        "title": "Rattle - Anthropic's NEW Language for Verification"
       }
     ],
     "Large Language Models": [
@@ -33118,6 +33133,176 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-22T13:14:17Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "VkgAyJrsYdA",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel": "Yannic Kilcher",
+      "published_at": "2026-12-22",
+      "duration_seconds": 2819,
+      "metrics": {
+        "views": 1346,
+        "likes": 87,
+        "comments": 37
+      },
+      "metadata": {
+        "description": "https://arxiv.org/abs/2611.37952\n\nAbstract:\nSparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10→80.24) and 4.40 HELMET points (42.97→47.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.\n\nAuthors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che, Huayang Li, Tian Liang, Hao Gu, Zhijiang Guo, Irwin King, Leo Liang\n\nLinks:\nHomepage: https://ykilcher.com\nMerch: https://ykilcher.com/merch\nYouTube: https://www.youtube.com/c/yannickilcher\nTwitter: https://twitter.com/ykilcher\nDiscord: https://ykilcher.com/discord\nLinkedIn: https://www.linkedin.com/in/ykilcher\n\nIf you want to support me, the best thing to do is to share out the content :)\n\nIf you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
+        "tags": [
+          "deep learning",
+          "machine learning",
+          "arxiv",
+          "explained",
+          "neural networks",
+          "ai",
+          "artificial intelligence",
+          "paper"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-22T22:39:03Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "DUvM458rSL4",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "channel": "Two Minute Papers",
+      "published_at": "2026-12-22",
+      "duration_seconds": 478,
+      "metrics": {
+        "views": 41635,
+        "likes": 1016,
+        "comments": 63
+      },
+      "metadata": {
+        "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi",
+        "tags": [
+          "ai"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-22T22:39:21Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "kh-JRyFcs60",
+      "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
+      "title": "Rattle - Anthropic's NEW Language for Verification",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-22",
+      "duration_seconds": 832,
+      "metrics": {
+        "views": 8739,
+        "likes": 139,
+        "comments": 29
+      },
+      "metadata": {
+        "description": "In this video I look at Rattle the new language created by Anthropic for verification of code outputs. It's along the lines of LEAN and even though most people will never use it, Rattle has some strong lessons for building agent loops going forward.\n\nCheckout CodeRabbit https://coderabbit.link/samwitteveenai-001 \nand thanks to CodeRabbit for Sponsoring.\n\n👨‍💻Github:: https://github.com/anthropics/rattle\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n⏱️Time Stamps:\n00:00 Anthropic Drops Rattle\n00:44 Why Code Review Breaks\n02:03 CodeRabbit\n03:20 Rattle Contracts Explained\n03:52 Lean Proofs Detour\n06:03 ANTT And Compile Time Safety\n06:59 Agents Need Verifiers\n08:20 Proving The Compiler Too\n09:28 Wild Demos And Riemann Proof\n10:02 Bigger Trend At Anthropic\n11:30 Why Open Source It\n12:10 What It Means For You\n13:18 Wrap Up And Outro",
+        "tags": [
+          "rattle",
+          "anthropic",
+          "anthropic rattle",
+          "lean",
+          "math proofs"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-22T22:39:38Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
