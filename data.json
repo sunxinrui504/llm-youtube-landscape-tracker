@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T22:39:39Z",
+  "last_updated": "2026-12-23T12:54:23Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1849,6 +1849,11 @@
         "video_id": "kh-JRyFcs60",
         "channel": "Sam Witteveen",
         "title": "Rattle - Anthropic's NEW Language for Verification"
+      },
+      {
+        "video_id": "g51aR_1GHM0",
+        "channel": "IBM Technology",
+        "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads"
       }
     ],
     "Large Language Models": [
@@ -33303,6 +33308,59 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-22T22:39:38Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "g51aR_1GHM0",
+      "url": "https://www.youtube.com/watch?v=g51aR_1GHM0",
+      "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-23",
+      "duration_seconds": 1787,
+      "metrics": {
+        "views": 1489,
+        "likes": 42,
+        "comments": 5
+      },
+      "metadata": {
+        "description": "Visit Security Intelligence podcast page to get more AI content  → https://ibm.biz/~h9vqJZNtU\n\nIf world leaders' passports aren't safe, how's yours doing?\n\nThis week on Security Intelligence, Nikki Robinson, Giacomo Casoni and Curtis Pitts join host Patrick Austin to break down three cybersecurity stories and what they mean for defenders.\n \nFirst, attackers are tearing through unpatched web servers using NemesIIS, a critical flaw in Microsoft's ASP.NET. Huntress has already counted more than 3,000 affected servers. The attacks are loud and easy to spot, so why are they so hard to contain?\n\nThen, a researcher finds his way into the passport and border control systems of six countries, where he could view travel records and even alter visas. His tools? Well-known web bugs and no AI. It's a lesson in getting the basics right, and in what can go wrong when an AI assistant has too much access.\n\nFinally, an AI-powered cyberattack on DoorDash exposes customer data, including delivery addresses and 273 million email addresses. You can change your password, but it's a lot harder to change your address. The panel considers whether companies should be holding on to all that data in the first place.\n\nAll that and more on Security Intelligence.\n\n0:00 – Intro\n01:08 – NemesIIS hits Microsoft web servers\n10:46 – Passport data exposed in six countries\n22:49 – AI-powered breach hits DoorDash\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~TnzoSyS5f\n#DoorDashdata #cybersecurity #nemesiis \n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-23T12:54:23Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
