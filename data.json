@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:54:23Z",
+  "last_updated": "2026-12-24T12:58:45Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1854,6 +1854,11 @@
         "video_id": "g51aR_1GHM0",
         "channel": "IBM Technology",
         "title": "VIP passports exposed, DoorDash hacked and NemesIIS spreads"
+      },
+      {
+        "video_id": "TDVSP1ragTA",
+        "channel": "IBM Technology",
+        "title": "What Drives AI Costs? From Model Size to AI Agents"
       }
     ],
     "Large Language Models": [
@@ -33361,6 +33366,59 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-23T12:54:23Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "TDVSP1ragTA",
+      "url": "https://www.youtube.com/watch?v=TDVSP1ragTA",
+      "title": "What Drives AI Costs? From Model Size to AI Agents",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-24",
+      "duration_seconds": 629,
+      "metrics": {
+        "views": 579,
+        "likes": 59,
+        "comments": 4
+      },
+      "metadata": {
+        "description": "Learn more about AI TCO & Usage here → https://ibm.biz/~yVPudkAhh\n\nWhat really drives the cost of AI? Martin Keen explains how model training, inference, latency, traffic, data, and infrastructure affect AI costs. Learn why chatbots, batch workloads, and AI agents have different cost drivers, and why cost per completed task matters more than token pricing alone.\n\n00:00 – What Actually Drives the Cost of AI?\n00:32 – Compare AI Build Costs vs. Run Costs\n01:00 – Understand Model Training Costs\n01:31 – Break Down AI Inference, Latency & Traffic Costs\n02:30 – Add Data and Infrastructure to AI Costs\n03:16 – See How Workloads Change AI Cost Drivers\n03:27 – Understand Real-Time Chatbot Costs\n04:32 – Compare Batch AI Processing Costs\n05:18 – See Why AI Agents Have Different Costs\n06:25 – Compare Cost per Token vs. Cost per Task\n07:12 – Include Engineering, Tools & Governance Costs\n08:04 – Track Total AI Spend Across Teams\n09:00 – Understand AI Unit Economics and Cost per Task\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~SmCztDgAL\n\nAI was used in the creation of the transcript, thumbnail, and metadata for this video.\n\n#aicost #aiagents #aimodel #llm #aioptimization \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-24T12:58:44Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
