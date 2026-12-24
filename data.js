@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-24T12:58:45Z",
+  "last_updated": "2026-12-24T22:21:49Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1859,6 +1859,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "TDVSP1ragTA",
         "channel": "IBM Technology",
         "title": "What Drives AI Costs? From Model Size to AI Agents"
+      },
+      {
+        "video_id": "Au3czL4O4vA",
+        "channel": "Sam Witteveen",
+        "title": "Dory 2 - NVIDIA's NEW Looped Transformer"
       }
     ],
     "Large Language Models": [
@@ -33419,6 +33424,82 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-24T12:58:44Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Au3czL4O4vA",
+      "url": "https://www.youtube.com/watch?v=Au3czL4O4vA",
+      "title": "Dory 2 - NVIDIA's NEW Looped Transformer",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-24",
+      "duration_seconds": 1099,
+      "metrics": {
+        "views": 17542,
+        "likes": 399,
+        "comments": 44
+      },
+      "metadata": {
+        "description": "In this video I look at the NVIDIA's Nemotron Labs' Dory 2 an fully new version of their 4B Looped Transformer\n\nDory2.0 blog: https://research.nvidia.com/labs/nemotron/dory2.0/\nHF: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4\n\nRelated videos\nDory 1: https://www.youtube.com/watch?v=vSCYL8ySh9g\n\n2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen\n\n🕵️ : Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻:Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️:Time Stamps:\n0:00 Intro: Dory 2.0 is out\n1:51 What’s new in Dory 2.0\n2:07 Dory 1 vs Dory 2\n3:08 Pick the loop count per request\n3:39 Weights, license and how to run it\n4:14 What more loops get you\n6:44 Depth vs speed\n7:27 Self-speculative decoding\n8:01 The four architecture changes\n8:53 Depth distillation\n10:30 Demo\n11:45 What NVFP4 buys you\n13:21 Speed: 1 loop vs 4 loops\n14:18 Why looped models matter\n15:12 Memory vs compute\n16:16 Mixture of experts vs looped\n17:32 Wrap-up",
+        "tags": [
+          "nvidia dory 2",
+          "dory 2.0",
+          "nemotron dory 2",
+          "nvidia dory 2.0 4b",
+          "dory2.0 4b",
+          "nemotron labs",
+          "looped transformer",
+          "looped language model",
+          "nvidia looped model",
+          "recurrent depth",
+          "loop count",
+          "depth distillation",
+          "self speculative decoding",
+          "nvfp4",
+          "gguf",
+          "vllm",
+          "llama.cpp",
+          "local llm",
+          "small language model",
+          "4b model",
+          "open weights model",
+          "nvidia nemotron",
+          "qwen 3.6 35b",
+          "test time compute"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-24T22:21:48Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
