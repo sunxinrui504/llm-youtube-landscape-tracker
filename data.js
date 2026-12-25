@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-24T22:21:49Z",
+  "last_updated": "2026-12-25T12:51:39Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1864,6 +1864,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "Au3czL4O4vA",
         "channel": "Sam Witteveen",
         "title": "Dory 2 - NVIDIA's NEW Looped Transformer"
+      },
+      {
+        "video_id": "HZSI0NxhhFY",
+        "channel": "IBM Technology",
+        "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027"
       }
     ],
     "Large Language Models": [
@@ -33500,6 +33505,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-24T22:21:48Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "HZSI0NxhhFY",
+      "url": "https://www.youtube.com/watch?v=HZSI0NxhhFY",
+      "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-25",
+      "duration_seconds": 2357,
+      "metrics": {
+        "views": 2884,
+        "likes": 64,
+        "comments": 10
+      },
+      "metadata": {
+        "description": "Visit Mixture of Experts podcast page to get more AI content  → https://ibm.biz/~nxBZodh5q\n\nWhat will we trust AI to do in 2027 that we don't today?\n\nThis week on Mixture of Experts, guest host Aili McConnon is joined by Jessica Nahulan, Deepa Krishnan and Judith Aquino to make their AI predictions for 2027. First, Jessica predicts shoppers will start letting AI agents complete their purchases. But who's responsible when an order goes wrong? Next, drawing on what she's seeing in Georgia, Deepa discusses what the data center boom means for the communities hosting them. Then, Judith shares her predictions for recursive self-improvement, particularly in math and coding. The panel considers how to keep AI from getting really good at doing something wrong. Finally, as we start building our own AI teammates, will we find ourselves with less work or simply more work to review?\n\nAll that and more on Mixture of Experts.\n\n00:00 – Intro\n01:03 – Will shoppers let AI agents check out?\n11:45 – Data centers face a human reality check\n21:52 – How far can AI self-improvement go?\n30:31 – What happens when AI is your coworker?\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nRead IBM Institute for Business Value’s 5 trends for 2027 → https://ibm.biz/~gZrmHbMEc\n#aipredictions #aiagents #agenticcommerce \n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-25T12:51:39Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
