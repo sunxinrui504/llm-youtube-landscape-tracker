@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:24:27Z",
+  "last_updated": "2026-12-27T21:43:03Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1874,6 +1874,11 @@
         "video_id": "AM5A4yig7UY",
         "channel": "IBM Technology",
         "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?"
+      },
+      {
+        "video_id": "a40aNSnpexI",
+        "channel": "Sam Witteveen",
+        "title": "Understanding DFlash2"
       }
     ],
     "Large Language Models": [
@@ -33616,6 +33621,57 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-27T12:24:26Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "a40aNSnpexI",
+      "url": "https://www.youtube.com/watch?v=a40aNSnpexI",
+      "title": "Understanding DFlash2",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-27",
+      "duration_seconds": 1255,
+      "metrics": {
+        "views": 6902,
+        "likes": 215,
+        "comments": 22
+      },
+      "metadata": {
+        "description": "In this video I look at DFlash2, what it is , how it works and how to evaluate it for your use cases. \n\nOriginal Paper: https://arxiv.org/abs/2602.06036\nDFlash2 Blog: https://inco.ai/blog/dflash2/\nInco models: https://huggingface.co/collections/incoai/dflash-2\nCool blog for Macs: https://tools.cooconsbit.com/en/articles/llamacpp-draft-dflash-vs-mlx-mac-mini-24gb-en\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n🕵️ Interested in building LLM Agents? Fill out the form below\nBuilding LLM Agents Form: https://drp.li/dIMes\n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n00:00 What is DFlash\n01:57 Speculative Decoding Basics\n03:44 Acceptance Metrics Explained\n05:15 DFlash Block Diffusion\n06:44 Hidden States Secret Sauce\n08:25 Benchmark Setup and Prompts\n10:16 DFlash 2 Key Upgrades\n13:16 Real Speedups and Batching\n14:11 Demo Runs\n17:22 Conclusions\n19:23 Future Possibilities",
+        "tags": []
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-27T21:43:02Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
