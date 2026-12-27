@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T12:51:39Z",
+  "last_updated": "2026-12-27T12:24:27Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1869,6 +1869,11 @@
         "video_id": "HZSI0NxhhFY",
         "channel": "IBM Technology",
         "title": "Humans aren't out of the loop yet: 4 AI predictions for 2027"
+      },
+      {
+        "video_id": "AM5A4yig7UY",
+        "channel": "IBM Technology",
+        "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?"
       }
     ],
     "Large Language Models": [
@@ -33558,6 +33563,59 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-25T12:51:39Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "AM5A4yig7UY",
+      "url": "https://www.youtube.com/watch?v=AM5A4yig7UY",
+      "title": "How Does Medallion Architecture Deliver Real-Time Data to AI Agents?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-27",
+      "duration_seconds": 481,
+      "metrics": {
+        "views": 208,
+        "likes": 19,
+        "comments": 0
+      },
+      "metadata": {
+        "description": "Learn more about Medallion Architecture here → https://ibm.biz/~HzxNVscLI\n\nAI agents can act in milliseconds and still make decisions using stale data. Shelby Fink explains how Medallion Architecture refines data through Bronze, Silver, and Gold, and why scheduled pipelines can delay that process. Learn how streaming data, continuous refinement, and governance help deliver current, trusted information to real-time AI agents.\n\n00:00 – Why AI Agents Need Real-Time Medallion Data\n00:42 – Understand How Agentic AI Changes Data Requirements\n01:27 – Explain Bronze, Silver & Gold Data Layers\n02:13 – Find Delays in Scheduled Medallion Pipelines\n02:41 – See Why Stale Data Creates AI Agent Problems\n03:18 – Follow a Real-Time Fraud Detection Example\n04:30 – Separate Medallion Architecture from Batch Delays\n04:49 – Understand Streamhouse Architecture\n05:20 – Build the 5 Pillars of Continuous Data Processing\n06:08 – Move from Bronze to Gold Continuously\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~1ED9kNXm2\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagents #medallion #streamingdata #dataengineering #streamhouse \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-27T12:24:26Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
