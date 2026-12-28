@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:43:03Z",
+  "last_updated": "2026-12-28T15:09:59Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1879,6 +1879,16 @@
         "video_id": "a40aNSnpexI",
         "channel": "Sam Witteveen",
         "title": "Understanding DFlash2"
+      },
+      {
+        "video_id": "E1m-lg9q7Jo",
+        "channel": "Sam Witteveen",
+        "title": "Building with Agent Swarms - Cloud & Local"
+      },
+      {
+        "video_id": "Yw-A3DE1V0w",
+        "channel": "IBM Technology",
+        "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?"
       }
     ],
     "Large Language Models": [
@@ -33672,6 +33682,136 @@
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-27T21:43:02Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "E1m-lg9q7Jo",
+      "url": "https://www.youtube.com/watch?v=E1m-lg9q7Jo",
+      "title": "Building with Agent Swarms - Cloud & Local",
+      "channel": "Sam Witteveen",
+      "published_at": "2026-12-28",
+      "duration_seconds": 1022,
+      "metrics": {
+        "views": 303,
+        "likes": 19,
+        "comments": 4
+      },
+      "metadata": {
+        "description": "In this video I look at building with Agent Swarms using the new Workstreams feature from Factory. This is a local harness that allows you to pick the various models for your agents both cloud models and/or local models. \n\nCheckout Workstreams yourself for free -  https://factory.com/workstreams?utm_source=youtube&utm_medium=paid_video&utm_campaign=samwitteveen_sponsor_202612&utm_content=workstreams\nand thanks to Factory for sponsoring.\n\n2nd Channel:  https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw\n\nTwitter: https://x.com/Sam_Witteveen \n\n👨‍💻Github:\nhttps://github.com/samwit/llm-tutorials\n\n⏱️Time Stamps:\n0:00 Intro\n0:40 Factory app: Starting a Workstream\n1:04 Picking an orchestrator model and agent models\n2:36 Tasks, files, browser and side chats\n5:36 Sending a follow-up to one agent\n5:54 Connectors and BYOK\n7:34 Adding a new task mid-run\n12:43 Pushing and PRs on GitHub\n13:20 Setting up local models\n16:00 Wrap-up",
+        "tags": [
+          "Factory AI",
+          "Factory Workstreams",
+          "Workstreams",
+          "agent swarms",
+          "multi-agent",
+          "multi agent AI",
+          "AI agents",
+          "AI coding agents",
+          "agent orchestration",
+          "orchestrator agent",
+          "AI coding",
+          "agentic coding",
+          "local models",
+          "local LLM",
+          "local AI agents",
+          "bring your own key",
+          "BYOK",
+          "Qwen4",
+          "Qwen4 35B",
+          "MiniCPM5",
+          "OpenAI compatible endpoint",
+          "Mac app with AI",
+          "Factory app",
+          "AI developer tools",
+          "Sam Witteveen"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-28T15:09:42Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Yw-A3DE1V0w",
+      "url": "https://www.youtube.com/watch?v=Yw-A3DE1V0w",
+      "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-28",
+      "duration_seconds": 1229,
+      "metrics": {
+        "views": 8904,
+        "likes": 402,
+        "comments": 44
+      },
+      "metadata": {
+        "description": "Learn more about AI Security here → https://ibm.biz/~JiS4zSkkW\n\nWhat cybersecurity trends could shape 2027? Jeff Crume explores how AI agents may change cyberattacks, zero-day discovery, phishing, and security monitoring. Learn why passkeys, non-human identities, post-quantum cryptography, and crypto agility could become increasingly important for defending modern systems.\n\n00:00 – Review Cybersecurity Predictions from 2026\n00:34 – Understand Prompt Injection and AI Agent Security\n02:22 – Examine AI Agents, Sandbox Escapes & Cyberattacks\n03:38 – Explore AI-Generated Malware and Agentic Ransomware\n04:36 – Understand Deepfakes and Passkey Adoption\n05:51 – Explore the Biggest Cybersecurity Trends for 2027\n06:44 – Understand Agentic Offensive Frameworks and AI Phishing\n08:14 – Examine Data Breach Costs and Detection Times\n09:38 – Explore AI-Powered Zero-Day Discovery\n10:32 – See How AI Could Improve Vulnerability Remediation\n12:36 – Secure AI Agents with Non-Human Identities\n13:51 – Monitor AI Agents with Other AI Systems\n16:09 – Understand Q-Day and Quantum Security Risks\n17:42 – Prepare with Post-Quantum Cryptography\n19:01 – Build Crypto Agility for Future Threats\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~dh4Z83KXG\n\nAI was used in the creation of the transcript, thumbnail, and metadata for this video.\n\n#cybersecurity #cybersecuritytrends #aicybersecurity #aiagents \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-28T15:09:59Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
