@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-28T15:09:59Z",
+  "last_updated": "2026-12-29T14:15:25Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1889,6 +1889,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "Yw-A3DE1V0w",
         "channel": "IBM Technology",
         "title": "Cybersecurity Trends 2027: What's Next for AI & Quantum Security?"
+      },
+      {
+        "video_id": "Z3rvGt5TVTM",
+        "channel": "IBM Technology",
+        "title": "AI APIs vs. Self Hosted AI: Which Should You Use?"
       }
     ],
     "Large Language Models": [
@@ -33812,6 +33817,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-28T15:09:59Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "Z3rvGt5TVTM",
+      "url": "https://www.youtube.com/watch?v=Z3rvGt5TVTM",
+      "title": "AI APIs vs. Self Hosted AI: Which Should You Use?",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-29",
+      "duration_seconds": 275,
+      "metrics": {
+        "views": 1723,
+        "likes": 111,
+        "comments": 4
+      },
+      "metadata": {
+        "description": "Learn more about choosing between AI APIs & Self-Hosted AI here → https://ibm.biz/~2VbbQbMDd\n\nShould you use an AI API or host the model yourself? Prachi Modi compares hosted AI APIs and self-hosted models across cost, data privacy, customization, observability, and infrastructure. Learn when managed services, self-hosting, or hybrid AI deployment make sense and how each affects control over your AI systems.\n\n00:00 – Choose Between AI APIs and Self-Hosted Models\n00:13 – See How Hosted AI APIs Work\n00:52 – Understand Data Privacy and Residency Concerns\n01:07 – Explore Self-Hosted AI Models\n01:22 – Customize Models for Specific Workloads\n01:40 – Gain Observability with Self-Hosted AI\n02:05 – Understand the Operational Cost of Self-Hosting\n02:41 – Compare API Pricing vs. Self-Hosting Costs\n03:08 – Combine Hosted and Self-Hosted AI Models\n03:47 – Balance Convenience, Control & Digital Sovereignty\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~XoaZpvKyT\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#selfhostedai #aiapi #aimodels #hybridai #aiengineering \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n🔵 IBM Technology: https://www.youtube.com/@IBMTechnology\n🔵 IBM: https://www.youtube.com/@IBM \n🔵 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-29T14:15:24Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
