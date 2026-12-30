@@ -1,5 +1,5 @@
 window.__TRACKER_DATA__ = {
-  "last_updated": "2026-12-29T14:15:25Z",
+  "last_updated": "2026-12-30T13:26:33Z",
   "themes_matrix": {
     "LLMs": [
       {
@@ -1894,6 +1894,11 @@ window.__TRACKER_DATA__ = {
         "video_id": "Z3rvGt5TVTM",
         "channel": "IBM Technology",
         "title": "AI APIs vs. Self Hosted AI: Which Should You Use?"
+      },
+      {
+        "video_id": "4PhI4smC4pw",
+        "channel": "IBM Technology",
+        "title": "Can AI fix the security problems it creates? IBM's Jeff Crume checks his crystal ball"
       }
     ],
     "Large Language Models": [
@@ -33870,6 +33875,59 @@ window.__TRACKER_DATA__ = {
         "has_auto_sub": false,
         "transcription_source": "unavailable",
         "processed_at": "2026-12-29T14:15:24Z"
+      },
+      "chapters": [],
+      "speaker_type": "Solo",
+      "speakers": [
+        "Speaker A"
+      ],
+      "ai_topics": [
+        "LLM"
+      ],
+      "summary": "Unavailable (empty_text).",
+      "dialogue_script": [],
+      "related_videos": [
+        {
+          "video_id": "zduSFxRajkE",
+          "title": "Let's build the GPT Tokenizer",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "kCc8FmEb1nY",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        },
+        {
+          "video_id": "t3YJ5hKiMQ0",
+          "title": "Building makemore Part 5: Building a WaveNet",
+          "reason": "Shared profile overlap (100% tag similarity)."
+        }
+      ]
+    },
+    {
+      "video_id": "4PhI4smC4pw",
+      "url": "https://www.youtube.com/watch?v=4PhI4smC4pw",
+      "title": "Can AI fix the security problems it creates? IBM's Jeff Crume checks his crystal ball",
+      "channel": "IBM Technology",
+      "published_at": "2026-12-30",
+      "duration_seconds": 1978,
+      "metrics": {
+        "views": 3876,
+        "likes": 86,
+        "comments": 14
+      },
+      "metadata": {
+        "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~MwRrslEqX\n\nWe've spent decades making AI smarter. Will 2027 be the year we teach it how to behave?\n\nThis week on Security Intelligence, IBM Distinguished Engineer Jeff Crume joins host Patrick Austin for a year-end special looking back at 2026 and ahead to what 2027 holds for defenders.\n\nFirst, the bad news: Cybercrime is increasingly operating like a business, rogue AI agents are misbehaving and the time it takes to detect a data breach has barely budged in a decade. \n\nThen, the good news: AI is uncovering vulnerabilities that have gone unnoticed for decades, and Jeff makes the case for using AI to keep other AI agents in check.\n\nFinally, Jeff pulls out his crystal ball and explains why the patch apocalypse might not last forever, whether breach costs will continue to climb and what defenders should prioritize in 2027.\n\nAll that and more on Security Intelligence.\n\n0:00 – Intro\n0:58 – 2026 bad news: Breaches & rogue AI\n15:41 – 2026 good news: Fighting AI with AI\n26:14 – 2027: Will the patch apocalypse end?\n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM → https://ibm.biz/~ew8LQueWa\n#aisecurity #cybersecurity #breaches \n\nAI was used in the creation of the transcript and metadata for this video.",
+        "tags": [
+          "IBM"
+        ]
+      },
+      "processing_info": {
+        "source_engine": "api_v3",
+        "has_manual_sub": false,
+        "has_auto_sub": false,
+        "transcription_source": "unavailable",
+        "processed_at": "2026-12-30T13:26:33Z"
       },
       "chapters": [],
       "speaker_type": "Solo",
